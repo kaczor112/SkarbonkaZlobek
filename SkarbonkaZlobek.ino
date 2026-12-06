@@ -10,7 +10,7 @@
 
   Co pokazuje wbudowana dioda „L” (LED_BUILTIN, pin D13)
   Przekaźnik wyłączony, A5 = HIGH    → 1 s świeci, 1 s jest zgaszona (pełny cykl 2 s).
-  Przekaźnik włączony,  A5 = LOW     → 125 ms świeci, 125 ms jest zgaszona (pełny cykl 500 ms).
+  Przekaźnik włączony,  A5 = LOW     → 125 ms świeci, 125 ms jest zgaszona (pełny cykl 250 ms).
   Po zmianie trybu dioda zaczyna od świecenia. Kolejna wpłata w szybkim trybie
   przedłuża pracę przekaźnika, a dioda utrzymuje swój rytm.
 
@@ -30,7 +30,7 @@
      GND. W pozostałym czasie wbudowany rezystor w Uno utrzymuje stan HIGH.
   4. Użyj modułu przekaźnikowego z wejściem IN zgodnym z 5 V, aktywnym stanem
      LOW. Podłącz A5 do IN, GND modułu do wspólnego GND, a VCC modułu 5 V do +5 V.
-     A5 podaje sygnał sterujący. Sama cewka przekaźnika wymaga osobnego sterownika.
+     A5 podaje sygnał sterujący. 
   5. Dioda „L” jest już na Uno. D13 pozostaw bez przewodu. Piny D0 i D1 służą
      do komunikacji szeregowej podczas wgrywania i testów.
 
@@ -43,7 +43,7 @@
      podłączonego Uno (np. COM3 w Windows). Wybierz „Weryfikuj”, potem „Wgraj”.
   4. Do testów pozostaw włączone TEST_SERIAL i ustaw monitor portu na 115200.
      Po restarcie zobaczysz „Start programu!”, a po zmianie wiązki „Uruchomiono!”.
-     Przed wgraniem wersji docelowej dodaj // na początku linii #define TEST_SERIAL
+     Przed wgraniem wersji docelowej dodaj '//' na początku linii #define TEST_SERIAL
      i ponownie wybierz „Wgraj”. Dioda i przekaźnik działają w obu wersjach.
 
   Sprawdzenie po wymianie
